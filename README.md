@@ -18,5 +18,5 @@ Projeto web desenvolvido em Node.js seguindo a arquitetura MVC.
    ```
 2. Inicie o servidor:
    ```bash
-   node server.js
+   npm start
    ```
