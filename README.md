@@ -1,22 +1,35 @@
 # Fullstack Atividade
 
-Projeto web desenvolvido em Node.js seguindo a arquitetura MVC.
+Projeto de desenvolvimento fullstack feito em Node.js
 
-## Estrutura do Projeto
-- `config/`: Configurações da aplicação e banco de dados
-- `controllers/`: Lógica de controle das requisições
-- `database/`: Arquivos e scripts de banco de dados
-- `models/`: Modelos de dados
-- `public/`: Arquivos estáticos (CSS, JS, imagens)
-- `routes/`: Definição das rotas da API/aplicação
-- `utils/`: Funções utilitárias
+## O que tem no projeto
 
-## Como executar
-1. Instale as dependências:
+- **config/** — Configurações gerais e conexão com o banco
+- **controllers/** — Lógica principal das rotas e requisições
+- **database/** — Arquivos e scripts do banco de dados
+- **models/** — Modelos de dados da aplicação
+- **prints/** — Imagens da aplicação funcionando
+- **public/** — Arquivos do front-end (HTML, CSS e JS)
+- **routes/** — Rotas da aplicação
+- **utils/** — Criptografia
+-  **server.js/** — cria, configura e liga o servidor que conecta o front-end às regras de negócio e ao banco de dados.
+
+## Como rodar na sua máquina
+
+1. Baixe o projeto:
    ```bash
+   git clone https://github.com/arthuralves15lda-cell/fullstack-atvd
+   ```
+
+2. Entre na pasta e instale as dependências:
+   ```bash
+   cd fullstack-atvd
    npm install
    ```
-2. Inicie o servidor:
+
+3. Inicie o servidor:
    ```bash
    npm start
    ```
+
+Depois abrir o navegador em `http://localhost:3000` (ou na porta que estiver configurada no `server.js`).
